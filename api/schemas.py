@@ -16,14 +16,15 @@ class OfferCreate(BaseModel):
 
 class OfferResponse(BaseModel):
     id: int
-    food_name: str
-    food_category: str
+    food_name: Optional[str] = None
+    food_category: Optional[str] = None
     food_type: str
     quantity: float
     expiry_hours: float
     created_at: datetime
     restaurant_location: Tuple[float, float]
     deadline_hours: float
+
 
 
 class ClassifyRequest(BaseModel):
